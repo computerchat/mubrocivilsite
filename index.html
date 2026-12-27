@@ -1,18 +1,20 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Er. Rakesh Verma | Civil Engineer</title>
-<meta name="description" content="Structural design, site supervision and project estimation by a practising civil engineer.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Avishi Associates | Civil Engineers, Architects &amp; Builders, Jabalpur</title>
+<link href="assets/logo-mark.png" rel="icon"/>
+<meta content="Avishi Associates, Jabalpur: civil plans, estimates, construction, valuation and interior design by Er. Vivek Beohar, Chartered Engineer." name="description"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&amp;family=Source+Serif+4:wght@400;600&amp;family=Playfair+Display:wght@700;800&amp;family=Noto+Sans+Devanagari:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
 <style>
 :root{
-  --ink:#14263B; --paper:#F5F6F4; --steel:#5C6B7A; --rule:#CBD2D8; --rebar:#B4532A; --white:#fff;
+  --ink:#0B1F3F; --paper:#FAF8F3; --steel:#5C6B7A; --rule:#CBD2D8; --rebar:#C9971F; --white:#fff;
   --bs-body-font-family:'Source Serif 4',Georgia,serif;
   --bs-body-color:var(--ink); --bs-body-bg:var(--paper);
   --bs-body-font-size:1.05rem; --bs-body-line-height:1.65;
@@ -20,14 +22,15 @@
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 h1,h2,h3,h4,.navbar-brand,.btn,.nav-link,.label{font-family:'Archivo',Arial,sans-serif}
 h1,h2,h3,h4{letter-spacing:-.01em;color:var(--ink)}
-a{color:var(--rebar)}
-.navbar{background:var(--paper);border-bottom:1px solid var(--rule)}
+a{color:#8a6410}
+.navbar{background:#fff;border-bottom:1px solid var(--rule)}
 .navbar-brand{font-weight:800;color:var(--ink)}
-.navbar-brand span{color:var(--rebar)}
+.brand-text{font-family:'Playfair Display',Georgia,serif;font-weight:800;font-size:1.35rem;line-height:1;color:var(--ink)}
+.brand-text small{display:block;font:600 .62rem 'Archivo',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#8a6410;margin-top:4px}
 .nav-link{font-weight:500;color:var(--ink)}
 .nav-link:hover{color:var(--rebar)}
-.btn-rebar{background:var(--rebar);border-color:var(--rebar);color:#fff;font-weight:700;border-radius:2px;padding:.7rem 1.4rem}
-.btn-rebar:hover{background:#963f1b;border-color:#963f1b;color:#fff}
+.btn-rebar{background:var(--rebar);border-color:var(--rebar);color:var(--ink);font-weight:700;border-radius:2px;padding:.7rem 1.4rem}
+.btn-rebar:hover{background:#E3B23C;border-color:#E3B23C;color:var(--ink)}
 .btn-line{border:2px solid var(--ink);color:var(--ink);font-weight:700;border-radius:2px;padding:.65rem 1.4rem}
 .btn-line:hover{background:var(--ink);color:#fff}
 :focus-visible{outline:3px solid var(--rebar);outline-offset:2px}
@@ -38,24 +41,26 @@ a{color:var(--rebar)}
   background-color:var(--ink);
   background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);
   background-size:32px 32px;background-position:-1px -1px;
-  padding:5.5rem 0 8.5rem
+  padding:5.5rem 0 10rem
 }
+.hero::before{content:"";position:absolute;inset:0;z-index:0;opacity:.5;
+  background:linear-gradient(90deg,#0B1F3F 18%,rgba(11,31,63,.65) 55%,rgba(11,31,63,.3) 100%),url(assets/building.jpg) 75% center/cover no-repeat}
 .hero .container{position:relative;z-index:2}
 .hero h1{font-weight:800;font-size:clamp(2.3rem,5.4vw,4.1rem);line-height:1.03;max-width:16ch;color:#fff}
-.hero h1 em{font-style:normal;color:#F2A65A}
+.hero h1 em{font-style:normal;color:#E9C46A}
 .hero p.lead{max-width:34rem;font-size:1.2rem;color:#cfd9e3}
 .hero .btn-line{border-color:#fff;color:#fff}
 .hero .btn-line:hover{background:#fff;color:var(--ink)}
 .badge-pill{display:inline-flex;align-items:center;gap:.5rem;font:600 .9rem 'Archivo',sans-serif;border:1px solid rgba(255,255,255,.35);padding:.35rem .8rem;border-radius:99px;margin-bottom:1.2rem;color:#fff}
-.badge-pill i{color:#F2A65A}
-.skyline{position:absolute;left:0;right:0;bottom:0;width:100%;height:150px;z-index:1}
-.titleblock{box-shadow:10px 10px 0 var(--rebar)}
+.badge-pill i{color:#E9C46A}
+.skyline{position:absolute;left:0;right:0;bottom:0;width:100%;height:130px;z-index:1}
+.titleblock{color:var(--ink);box-shadow:10px 10px 0 var(--rebar)}
 /* Stats strip overlaps hero */
 .stats{margin-top:-3.2rem;position:relative;z-index:3;padding:0}
-.stats .box{background:#fff;border:2px solid var(--ink);box-shadow:8px 8px 0 rgba(20,38,59,.15)}
+.stats .box{background:#fff;border:2px solid var(--ink);box-shadow:8px 8px 0 rgba(11,31,63,.15)}
 .stat{padding:1.3rem 1rem;text-align:center;border-right:1px solid var(--rule)}
 .stat:last-child{border-right:0}
-.stat b{display:block;font:800 2.1rem 'Archivo',sans-serif;color:var(--rebar);line-height:1}
+.stat b{display:block;font:800 2.1rem 'Archivo',sans-serif;color:#9A7010;line-height:1}
 .stat span{font:500 .9rem 'Archivo',sans-serif;color:var(--steel)}
 @media(max-width:767px){.stat{border-right:0;border-bottom:1px solid var(--rule)}.stat:last-child{border-bottom:0}}
 .titleblock{background:var(--white);border:2px solid var(--ink);font-family:'Archivo',Arial,sans-serif}
@@ -72,8 +77,8 @@ section{padding:4.5rem 0}
 
 /* Services */
 .svc{background:#fff;border:1px solid var(--rule);border-top:4px solid var(--rebar);padding:1.6rem 1.5rem 1.7rem;height:100%;transition:transform .2s,box-shadow .2s}
-.svc:hover{transform:translateY(-4px);box-shadow:0 14px 28px rgba(20,38,59,.12)}
-.svc i{display:grid;place-items:center;width:52px;height:52px;background:var(--ink);color:#F2A65A;font-size:1.5rem;margin-bottom:1rem}
+.svc:hover{transform:translateY(-4px);box-shadow:0 14px 28px rgba(11,31,63,.12)}
+.svc i{display:grid;place-items:center;width:52px;height:52px;background:var(--ink);color:#E9C46A;font-size:1.5rem;margin-bottom:1rem}
 .svc h3{font-size:1.25rem;font-weight:700}
 .svc p{color:var(--steel);margin:0}
 /* Projects */
@@ -86,18 +91,18 @@ section{padding:4.5rem 0}
 .proj h3{font-size:1.1rem;font-weight:700;margin:0 0 .3rem}
 .proj .meta{font-family:'Archivo',Arial,sans-serif;font-size:.85rem;color:var(--steel)}
 .proj{transition:transform .2s,box-shadow .2s;background:#fff}
-.proj:hover{transform:translateY(-4px);box-shadow:0 14px 28px rgba(20,38,59,.14)}
-.proj .plan{background:linear-gradient(135deg,#14263B,#24425f)}
-.proj .tag{position:absolute;top:10px;left:10px;background:var(--rebar);color:#fff;font:600 .75rem 'Archivo',sans-serif;padding:.2rem .6rem}
+.proj:hover{transform:translateY(-4px);box-shadow:0 14px 28px rgba(11,31,63,.14)}
+.proj .plan{background:linear-gradient(135deg,#0B1F3F,#183a66)}
+.proj .tag{position:absolute;top:10px;left:10px;background:var(--rebar);color:var(--ink);font:600 .75rem 'Archivo',sans-serif;padding:.2rem .6rem}
 .quote{background:var(--ink);color:#fff;padding:1.8rem;height:100%;position:relative}
-.quote i{font-size:2rem;color:#F2A65A}
+.quote i{font-size:2rem;color:#E9C46A}
 .quote p{font-size:1.05rem;margin:.4rem 0 1rem}
 .quote b{font-family:'Archivo',sans-serif}
 .quote small{display:block;color:#a9b8c6}
-.cta{background:var(--rebar);color:#fff;padding:3.5rem 0}
-.cta h2{color:#fff;font-weight:800}
-.cta .btn{background:#fff;color:var(--ink);font-weight:700;border-radius:2px;padding:.8rem 1.6rem}
-.cta .btn:hover{background:var(--ink);color:#fff}
+.cta{background:linear-gradient(90deg,#C9971F,#E3B23C);color:var(--ink);padding:3.5rem 0}
+.cta h2{color:var(--ink);font-weight:800}
+.cta .btn{background:var(--ink);color:#fff;font-weight:700;border-radius:2px;padding:.8rem 1.6rem}
+.cta .btn:hover{background:#fff;color:var(--ink)}
 
 /* Process: genuine sequence */
 .steps{counter-reset:s;list-style:none;padding:0;margin:0;border-left:2px solid var(--ink)}
@@ -108,19 +113,45 @@ section{padding:4.5rem 0}
 .steps p{margin:.15rem 0 0;color:var(--steel)}
 
 .form-control,.form-select{border-radius:2px;border-color:var(--steel)}
-.form-control:focus,.form-select:focus{border-color:var(--ink);box-shadow:0 0 0 .2rem rgba(180,83,42,.25)}
-footer{background:var(--ink);color:#cfd7df;padding:2rem 0}
+.form-control:focus,.form-select:focus{border-color:var(--ink);box-shadow:0 0 0 .2rem rgba(201,151,31,.3)}
+footer{position:relative;overflow:hidden;color:#b9c6d4;padding:4.5rem 0 0;border-top:4px solid var(--rebar);background-color:#07162e;
+  background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:32px 32px}
+.f-logo{display:flex;align-items:center;gap:.8rem;margin-bottom:1.1rem}
+.f-logo .tile{background:#fff;padding:.3rem .5rem;display:block}
+.f-logo img{height:42px;width:auto;display:block}
+.f-name{color:#fff}
+.f-name small{color:#E9C46A}
+.f-about{max-width:22rem}
+footer h4{font:700 .82rem 'Archivo',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#E9C46A;margin-bottom:1.2rem;padding-bottom:.7rem;border-bottom:1px solid rgba(233,196,106,.3);display:inline-block}
+.f-links{list-style:none;padding:0;margin:0}
+.f-links li{margin-bottom:.6rem}
+.f-links a{color:#cfd9e3;text-decoration:none;display:inline-flex;align-items:center}
+.f-links a::before{content:"";width:0;height:2px;background:#E9C46A;margin-right:0;transition:width .2s,margin .2s}
+.f-links a:hover{color:#fff}
+.f-links a:hover::before{width:14px;margin-right:.5rem}
+.f-chip{display:inline-block;border:1px solid rgba(233,196,106,.5);color:#E9C46A;padding:.15rem .7rem;font:600 .8rem 'Archivo',sans-serif;margin:0 .35rem .45rem 0}
+.f-cta{display:inline-flex;align-items:center;gap:.55rem;background:#25D366;color:#fff!important;font:700 .95rem 'Archivo',sans-serif;padding:.65rem 1.15rem;text-decoration:none;box-shadow:0 5px 0 #168a43;transition:transform .15s,box-shadow .15s}
+.f-cta:hover{transform:translateY(3px);box-shadow:0 2px 0 #168a43}
+.f-contact li{display:flex;gap:.8rem;margin-bottom:1rem;align-items:flex-start;line-height:1.5}
+.f-contact i{flex:none;color:#E9C46A;margin-top:.2rem}
+.f-contact a{color:#fff;text-decoration:none;word-break:break-word}
+.f-contact a:hover{color:#E9C46A}
+.f-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:3rem;padding:1.3rem 0 1.5rem;display:flex;flex-wrap:wrap;gap:.6rem 1.5rem;justify-content:space-between;align-items:center;font-size:.92rem}
+.f-motto{font:italic 600 1.05rem 'Playfair Display',Georgia,serif;color:#E9C46A}
+.f-top{color:#fff!important;text-decoration:none;font:600 .9rem 'Archivo',sans-serif;border:1px solid rgba(255,255,255,.35);padding:.35rem .9rem}
+.f-top:hover{background:#E9C46A;color:var(--ink)!important;border-color:#E9C46A}
+.ghost{position:absolute;left:0;right:0;bottom:-.2em;text-align:center;font:800 clamp(5rem,19vw,15rem)/1 'Playfair Display',Georgia,serif;color:transparent;-webkit-text-stroke:1px rgba(233,196,106,.16);letter-spacing:.04em;pointer-events:none;user-select:none;z-index:1;white-space:nowrap}
 footer a{color:#fff}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 /* Extra polish */
 .section-title::after{content:"";display:block;width:56px;height:4px;background:var(--rebar);margin-top:.6rem}
 .navbar{transition:box-shadow .25s,background .25s}
-.navbar.scrolled{box-shadow:0 6px 20px rgba(20,38,59,.12);background:rgba(245,246,244,.96);backdrop-filter:blur(6px)}
-.btn-rebar{box-shadow:0 6px 0 #7e3517;transition:transform .15s,box-shadow .15s}
-.btn-rebar:hover{transform:translateY(3px);box-shadow:0 3px 0 #7e3517}
-.btn-rebar:active{transform:translateY(6px);box-shadow:0 0 0 #7e3517}
-.accordion{--bs-accordion-border-color:var(--rule);--bs-accordion-border-radius:0;--bs-accordion-inner-border-radius:0;--bs-accordion-btn-focus-box-shadow:0 0 0 .2rem rgba(180,83,42,.25)}
+.navbar.scrolled{box-shadow:0 6px 20px rgba(11,31,63,.12);background:rgba(255,255,255,.96);backdrop-filter:blur(6px)}
+.btn-rebar{box-shadow:0 6px 0 #8a6410;transition:transform .15s,box-shadow .15s}
+.btn-rebar:hover{transform:translateY(3px);box-shadow:0 3px 0 #8a6410}
+.btn-rebar:active{transform:translateY(6px);box-shadow:0 0 0 #8a6410}
+.accordion{--bs-accordion-border-color:var(--rule);--bs-accordion-border-radius:0;--bs-accordion-inner-border-radius:0;--bs-accordion-btn-focus-box-shadow:0 0 0 .2rem rgba(201,151,31,.3)}
 .accordion-item{margin-bottom:.8rem;border:1px solid var(--rule)!important;border-left:4px solid var(--rebar)!important;background:#fff}
 .accordion-button{font:700 1.05rem 'Archivo',sans-serif;color:var(--ink);background:#fff}
 .accordion-button:not(.collapsed){background:var(--ink);color:#fff;box-shadow:none}
@@ -134,242 +165,310 @@ footer a{color:#fff}
 .js .reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
 .js .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}.btn-rebar,.fab{transition:none}}
+
+/* Avishi branding */
+.hero h1,.section-title,.cta h2{font-family:'Playfair Display',Georgia,serif}
+.hero h1{max-width:18ch}
+.hi{font-family:'Noto Sans Devanagari','Archivo',sans-serif;font-weight:700;font-size:.95rem;color:#8a6410;margin-top:.15rem}
+.about-img{position:relative;padding-bottom:2.2rem}
+.about-img img.main{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:62% center;border:6px solid #fff;box-shadow:12px 12px 0 var(--rebar)}
+.about-logo{position:absolute;right:12px;bottom:0;width:150px;background:#fff;padding:.5rem;box-shadow:0 12px 28px rgba(11,31,63,.25);border-top:4px solid var(--rebar)}
+.about-logo img{width:100%;display:block}
+.ticks li{padding:.35rem 0;font-weight:600}
+.ticks i{color:var(--rebar);margin-right:.5rem}
+.motto{font:italic 600 1.5rem 'Playfair Display',Georgia,serif;color:var(--ink);border-left:4px solid var(--rebar);padding-left:1rem;margin-top:1.5rem}
+.contact-list li{display:flex;gap:.9rem;padding:.6rem 0;border-bottom:1px solid var(--rule)}
+.contact-list i{flex:none;display:grid;place-items:center;width:38px;height:38px;background:var(--ink);color:#E9C46A}
+.map-wrap{margin-top:1.2rem;border:3px solid var(--ink);box-shadow:8px 8px 0 var(--rebar);line-height:0}
+.map-wrap iframe{width:100%;height:260px}
+.maplink{color:inherit;text-decoration:underline;text-decoration-color:var(--rebar);text-underline-offset:3px}
+.maplink:hover{color:#8a6410}
+.titleblock .maplink{text-decoration:none;color:var(--ink)}
+.titleblock .maplink i{font-size:.75em;color:#8a6410}
+footer .maplink{color:#E9C46A}
+footer .maplink:hover{color:#fff}
+.lang-toggle{display:inline-flex;border:2px solid var(--ink)}
+.lang-toggle button{border:0;background:transparent;color:var(--ink);font:700 .85rem 'Archivo','Noto Sans Devanagari',sans-serif;padding:.3rem .75rem;cursor:pointer}
+.lang-toggle button.active{background:var(--ink);color:#fff}
+html[lang="hi"] *:not(i):not(.brand-text):not(.brand-text *){font-family:'Noto Sans Devanagari','Archivo',sans-serif}
+html[lang="hi"] .hero h1{max-width:none;line-height:1.3;font-weight:800}
+html[lang="hi"] .section-title,html[lang="hi"] .cta h2{line-height:1.35}
+html[lang="hi"] .svc h3 small.hi{font-family:'Archivo',sans-serif;font-weight:600}
+.contact-list a:not(.maplink){text-decoration:none}
 </style>
 </head>
 <body>
-
 <nav class="navbar navbar-expand-lg sticky-top">
-  <div class="container">
-    <a class="navbar-brand" href="#top">Rakesh Verma<span>.</span>CE</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
-    <div class="collapse navbar-collapse" id="nav">
-      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
-        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
-        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-        <li class="nav-item"><a class="nav-link" href="#process">How I work</a></li>
-        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-        <li class="nav-item ms-lg-2"><a class="btn btn-rebar btn-sm" href="#contact">Request a quote</a></li>
-      </ul>
-    </div>
-  </div>
+<div class="container">
+<a class="navbar-brand d-flex align-items-center gap-2" href="#top"><img alt="" height="46" src="assets/logo-mark.png" width="72"/><span class="brand-text" data-i18n="k1">Avishi<small>Associates</small></span></a>
+<button aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-bs-target="#nav" data-bs-toggle="collapse" type="button"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="nav">
+<ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+<li class="nav-item"><a class="nav-link" data-i18n="k2" href="#about">About</a></li>
+<li class="nav-item"><a class="nav-link" data-i18n="k3" href="#services">Services</a></li>
+<li class="nav-item"><a class="nav-link" data-i18n="k4" href="#projects">Projects</a></li>
+<li class="nav-item"><a class="nav-link" data-i18n="k5" href="#process">How we work</a></li>
+<li class="nav-item"><a class="nav-link" data-i18n="k6" href="#contact">Contact</a></li>
+<li class="nav-item ms-lg-2"><div class="lang-toggle" role="group" aria-label="Language"><button type="button" data-lang="en" class="active" aria-pressed="true">EN</button><button type="button" data-lang="hi" aria-pressed="false">हिं</button></div></li>
+        <li class="nav-item ms-lg-2"><a class="btn btn-rebar btn-sm" data-i18n="k7" href="#contact">Request a quote</a></li>
+</ul>
+</div>
+</div>
 </nav>
-
 <header class="hero" id="top">
-  <div class="container">
-    <div class="row align-items-center g-5">
-      <div class="col-lg-7">
-        <div class="badge-pill"><i class="bi bi-patch-check-fill"></i> Licensed civil engineer</div>
-        <h1>Buildings that stand up to the <em>load</em> and the budget.</h1>
-        <p class="lead mt-3">Structural design, site supervision and cost estimation for homes, commercial buildings and small infrastructure.</p>
-        <div class="d-flex flex-wrap gap-2 mt-4">
-          <a href="#contact" class="btn btn-rebar">Request a quote</a>
-          <a href="#projects" class="btn btn-line">See completed work</a>
-        </div>
-      </div>
-      <div class="col-lg-5">
-        <div class="titleblock" role="table" aria-label="Engineer details">
-          <div class="hd">Engineer details</div>
-          <div class="row-tb" role="row"><div class="k">Name</div><div class="v">Er. Rakesh Verma</div></div>
-          <div class="row-tb" role="row"><div class="k">Qualification</div><div class="v">B.E. Civil Engineering</div></div>
-          <div class="row-tb" role="row"><div class="k">Experience</div><div class="v">8 years</div></div>
-          <div class="row-tb" role="row"><div class="k">Projects</div><div class="v">60+ completed</div></div>
-          <div class="row-tb" role="row"><div class="k">Based in</div><div class="v">Your city, State</div></div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <svg class="skyline" viewBox="0 0 1200 150" preserveAspectRatio="none" aria-hidden="true">
-    <path fill="#F5F6F4" d="M0 150V120h90v-40h60v40h70v-70h50v70h80v-50h70v50h60V90h40v30h90v-60h60v60h70v-45h60v45h80v-80h50v80h90v-35h70v35h90v-55h60v55h40v30z" opacity=".12"/>
-    <path fill="#F5F6F4" d="M0 150v-30h120v-25h70v25h110v-40h60v40h140v-20h80v20h100v-50h70v50h120v-30h90v30h110v-45h60v45h120v15z"/>
-    <g stroke="#F2A65A" stroke-width="3" fill="none"><path d="M980 110V20M940 20h170M1090 20v30M980 20l-40 30M980 20l60-0"/></g>
-  </svg>
+<div class="container">
+<div class="row align-items-center g-5">
+<div class="col-lg-7">
+<div class="badge-pill" data-i18n="k8"><i class="bi bi-patch-check-fill"></i> Chartered Engineer · AMIE</div>
+<h1 data-i18n="k9">Building dreams with <em>strong foundations</em>.</h1>
+<p class="lead mt-3" data-i18n="k10">Civil plans, estimates, construction, valuation and interior design for homes, shops, factories and every kind of building in Jabalpur.</p>
+<div class="d-flex flex-wrap gap-2 mt-4">
+<a class="btn btn-rebar" data-i18n="k11" href="#contact">Request a quote</a>
+<a class="btn btn-line" href="tel:+919179669671"><i class="bi bi-telephone-fill me-2"></i>91796 69671</a>
+</div>
+</div>
+<div class="col-lg-5">
+<div aria-label="Engineer details" class="titleblock" role="table">
+<div class="hd" data-i18n="k12">Engineer details</div>
+<div class="row-tb" role="row"><div class="k" data-i18n="k13">Name</div><div class="v" data-i18n="k14">Er. Vivek Beohar</div></div>
+<div class="row-tb" role="row"><div class="k" data-i18n="k15">Qualification</div><div class="v" data-i18n="k16">B.E. (Civil), MBA, AMIE</div></div>
+<div class="row-tb" role="row"><div class="k" data-i18n="k17">Email</div><div class="v"><a data-i18n="k18" href="mailto:vivek.beohar87@gmail.com" style="color:inherit;text-decoration:none;word-break:break-all">vivek.beohar87@gmail.com</a></div></div>
+<div class="row-tb" role="row"><div class="k" data-i18n="k19">Mobile</div><div class="v"><a href="tel:+919179669671" style="color:inherit;text-decoration:none">91796 69671</a></div></div>
+<div class="row-tb" role="row"><div class="k" data-i18n="k20">Office</div><div class="v"><a class="maplink" data-i18n="k21" href="https://www.google.com/maps/search/?api=1&amp;query=Vidit+Fortune+Star+City+Phase+4+Karmeta+Jabalpur" rel="noopener" target="_blank" title="Open in Google Maps">Karmeta, Jabalpur <i class="bi bi-box-arrow-up-right"></i></a></div></div>
+</div>
+</div>
+</div>
+</div>
+<svg aria-hidden="true" class="skyline" preserveaspectratio="xMidYMax slice" viewbox="0 0 1200 130">
+<defs><pattern height="16" id="win" patternunits="userSpaceOnUse" width="14"><rect fill="#E9C46A" height="6" opacity=".4" width="5" x="4" y="5"></rect></pattern></defs>
+<g fill="#12294f"><rect height="60" width="110" x="0" y="70"></rect><rect height="85" width="70" x="110" y="45"></rect><rect height="70" width="90" x="180" y="60"></rect><rect height="95" width="60" x="270" y="35"></rect><rect height="75" width="100" x="330" y="55"></rect><rect height="100" width="70" x="430" y="30"></rect><rect height="65" width="90" x="500" y="65"></rect><rect height="90" width="60" x="590" y="40"></rect><rect height="70" width="110" x="650" y="60"></rect><rect height="95" width="70" x="760" y="35"></rect><rect height="60" width="90" x="830" y="70"></rect><rect height="85" width="70" x="920" y="45"></rect><rect height="55" width="80" x="990" y="75"></rect><rect height="90" width="60" x="1070" y="40"></rect><rect height="65" width="70" x="1130" y="65"></rect></g>
+<g fill="#183a66"><rect height="55" width="80" x="0" y="75"></rect><rect height="75" width="50" x="80" y="55"></rect><rect height="45" width="70" x="130" y="85"></rect><rect height="85" width="60" x="200" y="45"></rect><rect height="50" width="90" x="260" y="80"></rect><rect height="70" width="50" x="350" y="60"></rect><rect height="40" width="80" x="400" y="90"></rect><rect height="80" width="60" x="480" y="50"></rect><rect height="45" width="90" x="540" y="85"></rect><rect height="65" width="50" x="630" y="65"></rect><rect height="40" width="80" x="680" y="90"></rect><rect height="75" width="60" x="760" y="55"></rect><rect height="48" width="70" x="820" y="82"></rect><rect height="70" width="50" x="890" y="60"></rect><rect height="50" width="90" x="1010" y="80"></rect><rect height="60" width="100" x="1100" y="70"></rect></g>
+<g fill="url(#win)"><rect height="55" width="80" x="0" y="75"></rect><rect height="75" width="50" x="80" y="55"></rect><rect height="45" width="70" x="130" y="85"></rect><rect height="85" width="60" x="200" y="45"></rect><rect height="50" width="90" x="260" y="80"></rect><rect height="70" width="50" x="350" y="60"></rect><rect height="40" width="80" x="400" y="90"></rect><rect height="80" width="60" x="480" y="50"></rect><rect height="45" width="90" x="540" y="85"></rect><rect height="65" width="50" x="630" y="65"></rect><rect height="40" width="80" x="680" y="90"></rect><rect height="75" width="60" x="760" y="55"></rect><rect height="48" width="70" x="820" y="82"></rect><rect height="70" width="50" x="890" y="60"></rect><rect height="50" width="90" x="1010" y="80"></rect><rect height="60" width="100" x="1100" y="70"></rect></g>
+<g fill="none" opacity=".9" stroke="#E9C46A" stroke-width="1.5"><path d="M940 130V40M980 130V40M1020 130V40M940 40H1020M940 70H1020M940 100H1020"></path><path d="M1080 130V12M1096 130V12M1080 12h16M1080 30l16 18M1096 30l-16 18M1080 50l16 18M1096 50l-16 18M1080 70l16 18M1096 70l-16 18M1080 90l16 18M1096 90l-16 18"></path><path d="M990 12H1160M1160 12v10M1088 12l-98 0M1088 4v8M1088 4l-70 8M1088 4l60 8M1000 12v8M1000 20v30M996 50h8"></path></g>
+</svg>
 </header>
-
 <div class="stats"><div class="container"><div class="box row g-0">
-  <div class="col-6 col-md-3 stat"><b data-count="8" data-suffix="+">8+</b><span>Years of practice</span></div>
-  <div class="col-6 col-md-3 stat"><b data-count="60" data-suffix="+">60+</b><span>Projects delivered</span></div>
-  <div class="col-6 col-md-3 stat"><b data-count="100" data-suffix="%">100%</b><span>Site visits documented</span></div>
-  <div class="col-6 col-md-3 stat"><b data-count="24" data-suffix=" h">24 h</b><span>Reply to enquiries</span></div>
+<div class="col-6 col-md-3 stat"><b data-count="6">6</b><span data-i18n="k22">Core services</span></div>
+<div class="col-6 col-md-3 stat"><b data-count="4">4</b><span data-i18n="k23">Sectors served</span></div>
+<div class="col-6 col-md-3 stat"><b data-i18n="k24">AMIE</b><span data-i18n="k25">Chartered Engineer</span></div>
+<div class="col-6 col-md-3 stat"><b data-i18n="k26">MBA</b><span data-i18n="k27">Management qualified</span></div>
 </div></div></div>
-
+<section id="about">
+<div class="container">
+<div class="row g-5 align-items-center">
+<div class="col-lg-6">
+<div class="about-img">
+<img alt="Modern multi-storey residential building with glass balconies" class="main" loading="lazy" src="assets/building.jpg"/>
+<div class="about-logo"><img alt="Avishi Associates logo" loading="lazy" src="assets/logo-full.png"/></div>
+</div>
+</div>
+<div class="col-lg-6">
+<h2 class="section-title" data-i18n="k28">Engineers, architects and builders</h2>
+<p data-i18n="k29">Avishi Associates is led by <strong>Er. Vivek Beohar</strong>: B.E. (Civil), MBA, AMIE and Chartered Engineer, a member of the Institute of Engineers, Jabalpur Division. From the first plan to the final handover, you deal with one team.</p>
+<ul class="ticks list-unstyled">
+<li data-i18n="k30"><i class="bi bi-check-circle-fill"></i> Plans, estimates and construction under one roof</li>
+<li data-i18n="k31"><i class="bi bi-check-circle-fill"></i> Residential, commercial, industrial and interiors</li>
+<li data-i18n="k32"><i class="bi bi-check-circle-fill"></i> Safety builds a better tomorrow, on every site</li>
+</ul>
+<p class="motto" data-i18n="k33">“Strong structures last forever.”</p>
+</div>
+</div>
+</div>
+</section>
 <section id="services">
-  <div class="container">
-    <h2 class="section-title">Services</h2>
-    <p class="section-sub mb-5">From the first sketch to the final handover, you deal with one engineer.</p>
-    <div class="row g-4">
-      <div class="col-md-6 col-lg-4"><div class="svc"><i class="bi bi-bounding-box"></i><h3>Structural design</h3><p>RCC and steel design for houses, apartments and commercial buildings, with drawings your contractor can build from.</p></div></div>
-      <div class="col-md-6 col-lg-4"><div class="svc"><i class="bi bi-clipboard-check"></i><h3>Site supervision</h3><p>Regular visits to check reinforcement, concrete quality, levels and workmanship before each pour.</p></div></div>
-      <div class="col-md-6 col-lg-4"><div class="svc"><i class="bi bi-calculator"></i><h3>Estimation and BOQ</h3><p>Material quantities and itemised costs, so you can compare contractor quotes fairly.</p></div></div>
-      <div class="col-md-6 col-lg-4"><div class="svc"><i class="bi bi-file-earmark-check"></i><h3>Planning and approvals</h3><p>Floor plans, elevations and the paperwork for municipal building permission.</p></div></div>
-      <div class="col-md-6 col-lg-4"><div class="svc"><i class="bi bi-geo-alt"></i><h3>Land survey and layout</h3><p>Boundary marking, levelling and foundation layout using a total station.</p></div></div>
-      <div class="col-md-6 col-lg-4"><div class="svc"><i class="bi bi-search"></i><h3>Structural audit</h3><p>Condition checks on older buildings, with a written report on cracks, damp and repair options.</p></div></div>
-    </div>
-  </div>
+<div class="container">
+<h2 class="section-title" data-i18n="k34">Services</h2>
+<p class="section-sub mb-5" data-i18n="k35">Everything your building needs, under one roof.</p>
+<div class="row g-4">
+<div class="col-md-6 col-lg-4"><div class="svc"><i class="bi bi-house-door"></i><h3 data-i18n="k36">Civil plan<small class="hi d-block">सिविल प्लान</small></h3><p data-i18n="k37">Floor plans, elevations and structural drawings, ready for approval and for your contractor.</p></div></div>
+<div class="col-md-6 col-lg-4"><div class="svc"><i class="bi bi-calculator"></i><h3 data-i18n="k38">Estimate<small class="hi d-block">एस्टीमेट</small></h3><p data-i18n="k39">Detailed quantities and costs, so you can budget with confidence and compare quotes.</p></div></div>
+<div class="col-md-6 col-lg-4"><div class="svc"><i class="bi bi-cone-striped"></i><h3 data-i18n="k40">Construction<small class="hi d-block">कंस्ट्रक्शन</small></h3><p data-i18n="k41">Quality construction with regular supervision at every stage, from foundation to finishing.</p></div></div>
+<div class="col-md-6 col-lg-4"><div class="svc"><i class="bi bi-clipboard-data"></i><h3 data-i18n="k42">Valuation<small class="hi d-block">वेल्यूएशन</small></h3><p data-i18n="k43">Property and building valuation reports for loans, purchase, sale and records.</p></div></div>
+<div class="col-md-6 col-lg-4"><div class="svc"><i class="bi bi-lamp"></i><h3 data-i18n="k44">Interior design<small class="hi d-block">इंटीरियर डिज़ाइन</small></h3><p data-i18n="k45">Layouts, false ceilings, furniture and finishes that make the space work for you.</p></div></div>
+<div class="col-md-6 col-lg-4"><div class="svc"><i class="bi bi-buildings"></i><h3 data-i18n="k46">All building work<small class="hi d-block">समस्त प्रकार के भवन निर्माण कार्य</small></h3><p data-i18n="k47">Homes, shops, factories and more, handled from start to finish.</p></div></div>
+</div>
+</div>
 </section>
-
-<section id="projects" class="band">
-  <div class="container">
-    <h2 class="section-title">Completed projects</h2>
-    <p class="section-sub mb-4">Sample entries. Replace them with real projects and photos.</p>
-    <div class="filters d-flex flex-wrap gap-2 mb-4" role="group" aria-label="Filter projects">
-      <button class="btn active" data-filter="all">All</button>
-      <button class="btn" data-filter="residential">Residential</button>
-      <button class="btn" data-filter="commercial">Commercial</button>
-      <button class="btn" data-filter="infra">Infrastructure</button>
-    </div>
-    <div class="row g-4" id="projGrid">
-      <div class="col-md-6 col-lg-4 p-item" data-cat="residential"><article class="proj">
-        <div class="plan"><svg viewBox="0 0 300 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#8fa3b8" stroke-width="1.5"><rect x="60" y="30" width="180" height="90"/><line x1="150" y1="30" x2="150" y2="120"/><line x1="60" y1="75" x2="150" y2="75"/></g><g stroke="#B4532A" stroke-width="1"><line x1="60" y1="18" x2="240" y2="18"/><line x1="60" y1="13" x2="60" y2="23"/><line x1="240" y1="13" x2="240" y2="23"/></g></svg><span class="tag">Residential</span></div>
-        <div class="body"><h3>Two-storey family house</h3><div class="meta">Residential · 2,400 sq ft · RCC frame</div></div></article></div>
-      <div class="col-md-6 col-lg-4 p-item" data-cat="commercial"><article class="proj">
-        <div class="plan"><svg viewBox="0 0 300 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#8fa3b8" stroke-width="1.5"><rect x="40" y="25" width="220" height="100"/><line x1="113" y1="25" x2="113" y2="125"/><line x1="186" y1="25" x2="186" y2="125"/><line x1="40" y1="75" x2="260" y2="75"/></g><g stroke="#B4532A" stroke-width="1"><line x1="40" y1="14" x2="260" y2="14"/><line x1="40" y1="9" x2="40" y2="19"/><line x1="260" y1="9" x2="260" y2="19"/></g></svg><span class="tag">Commercial</span></div>
-        <div class="body"><h3>Shopping complex, G+3</h3><div class="meta">Commercial · 12 shops · Basement parking</div></div></article></div>
-      <div class="col-md-6 col-lg-4 p-item" data-cat="infra"><article class="proj">
-        <div class="plan"><svg viewBox="0 0 300 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#8fa3b8" stroke-width="1.5"><path d="M20 100 H280"/><path d="M60 100 V60 M130 100 V60 M200 100 V60 M270 100 V60"/><path d="M20 60 H280"/></g><g stroke="#B4532A" stroke-width="1"><line x1="60" y1="40" x2="270" y2="40"/><line x1="60" y1="35" x2="60" y2="45"/><line x1="270" y1="35" x2="270" y2="45"/></g></svg><span class="tag">Infrastructure</span></div>
-        <div class="body"><h3>Village culvert and approach road</h3><div class="meta">Infrastructure · 18 m span · Panchayat work</div></div></article></div>
-      <div class="col-md-6 col-lg-4 p-item" data-cat="residential"><article class="proj">
-        <div class="plan"><svg viewBox="0 0 300 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#8fa3b8" stroke-width="1.5"><rect x="80" y="20" width="140" height="110"/><line x1="80" y1="60" x2="220" y2="60"/><line x1="80" y1="95" x2="220" y2="95"/></g></svg><span class="tag">Residential</span></div>
-        <div class="body"><h3>Apartment block, 8 flats</h3><div class="meta">Residential · Stilt + 4 floors</div></div></article></div>
-      <div class="col-md-6 col-lg-4 p-item" data-cat="commercial"><article class="proj">
-        <div class="plan"><svg viewBox="0 0 300 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#8fa3b8" stroke-width="1.5"><path d="M30 120 L150 30 L270 120 Z"/><line x1="30" y1="120" x2="270" y2="120"/><line x1="90" y1="75" x2="210" y2="75"/></g></svg><span class="tag">Commercial</span></div>
-        <div class="body"><h3>Warehouse with steel roof truss</h3><div class="meta">Commercial · 6,000 sq ft · PEB shed</div></div></article></div>
-      <div class="col-md-6 col-lg-4 p-item" data-cat="infra"><article class="proj">
-        <div class="plan"><svg viewBox="0 0 300 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#8fa3b8" stroke-width="1.5"><path d="M20 110 Q150 20 280 110"/><line x1="20" y1="110" x2="280" y2="110"/><path d="M85 110 V68 M150 110 V50 M215 110 V68"/></g></svg><span class="tag">Infrastructure</span></div>
-        <div class="body"><h3>Rainwater harvesting and drainage</h3><div class="meta">Infrastructure · School campus</div></div></article></div>
-    </div>
-  </div>
+<section class="band" id="projects">
+<div class="container">
+<h2 class="section-title" data-i18n="k48">Completed projects</h2>
+<p class="section-sub mb-4" data-i18n="k49">Sample entries. Replace them with real projects and photos.</p>
+<div aria-label="Filter projects" class="filters d-flex flex-wrap gap-2 mb-4" role="group">
+<button class="btn active" data-filter="all" data-i18n="k50">All</button>
+<button class="btn" data-filter="residential" data-i18n="k51">Residential</button>
+<button class="btn" data-filter="commercial" data-i18n="k52">Commercial</button>
+<button class="btn" data-filter="industrial" data-i18n="k53">Industrial</button>
+<button class="btn" data-filter="interiors" data-i18n="k54">Interiors</button>
+</div>
+<div class="row g-4" id="projGrid">
+<div class="col-md-6 col-lg-4 p-item" data-cat="residential"><article class="proj">
+<div class="plan"><svg aria-hidden="true" preserveaspectratio="xMidYMid slice" viewbox="0 0 300 150"><g fill="none" stroke="#8fa3b8" stroke-width="1.5"><rect height="90" width="180" x="60" y="30"></rect><line x1="150" x2="150" y1="30" y2="120"></line><line x1="60" x2="150" y1="75" y2="75"></line></g><g stroke="#B4532A" stroke-width="1"><line x1="60" x2="240" y1="18" y2="18"></line><line x1="60" x2="60" y1="13" y2="23"></line><line x1="240" x2="240" y1="13" y2="23"></line></g></svg><span class="tag" data-i18n="k55">Residential</span></div>
+<div class="body"><h3 data-i18n="k56">Two-storey family house</h3><div class="meta" data-i18n="k57">Residential · 2,400 sq ft · RCC frame</div></div></article></div>
+<div class="col-md-6 col-lg-4 p-item" data-cat="commercial"><article class="proj">
+<div class="plan"><svg aria-hidden="true" preserveaspectratio="xMidYMid slice" viewbox="0 0 300 150"><g fill="none" stroke="#8fa3b8" stroke-width="1.5"><rect height="100" width="220" x="40" y="25"></rect><line x1="113" x2="113" y1="25" y2="125"></line><line x1="186" x2="186" y1="25" y2="125"></line><line x1="40" x2="260" y1="75" y2="75"></line></g><g stroke="#B4532A" stroke-width="1"><line x1="40" x2="260" y1="14" y2="14"></line><line x1="40" x2="40" y1="9" y2="19"></line><line x1="260" x2="260" y1="9" y2="19"></line></g></svg><span class="tag" data-i18n="k58">Commercial</span></div>
+<div class="body"><h3 data-i18n="k59">Shopping complex, G+3</h3><div class="meta" data-i18n="k60">Commercial · 12 shops · Basement parking</div></div></article></div>
+<div class="col-md-6 col-lg-4 p-item" data-cat="industrial"><article class="proj">
+<div class="plan"><svg aria-hidden="true" preserveaspectratio="xMidYMid slice" viewbox="0 0 300 150"><g fill="none" stroke="#8fa3b8" stroke-width="1.5"><path d="M20 100 H280"></path><path d="M60 100 V60 M130 100 V60 M200 100 V60 M270 100 V60"></path><path d="M20 60 H280"></path></g><g stroke="#B4532A" stroke-width="1"><line x1="60" x2="270" y1="40" y2="40"></line><line x1="60" x2="60" y1="35" y2="45"></line><line x1="270" x2="270" y1="35" y2="45"></line></g></svg><span class="tag" data-i18n="k61">Industrial</span></div>
+<div class="body"><h3 data-i18n="k62">Factory shed, PEB structure</h3><div class="meta" data-i18n="k63">Industrial · Steel structure</div></div></article></div>
+<div class="col-md-6 col-lg-4 p-item" data-cat="residential"><article class="proj">
+<div class="plan"><svg aria-hidden="true" preserveaspectratio="xMidYMid slice" viewbox="0 0 300 150"><g fill="none" stroke="#8fa3b8" stroke-width="1.5"><rect height="110" width="140" x="80" y="20"></rect><line x1="80" x2="220" y1="60" y2="60"></line><line x1="80" x2="220" y1="95" y2="95"></line></g></svg><span class="tag" data-i18n="k64">Residential</span></div>
+<div class="body"><h3 data-i18n="k65">Apartment block, 8 flats</h3><div class="meta" data-i18n="k66">Residential · Stilt + 4 floors</div></div></article></div>
+<div class="col-md-6 col-lg-4 p-item" data-cat="interiors"><article class="proj">
+<div class="plan"><svg aria-hidden="true" preserveaspectratio="xMidYMid slice" viewbox="0 0 300 150"><g fill="none" stroke="#8fa3b8" stroke-width="1.5"><path d="M30 120 L150 30 L270 120 Z"></path><line x1="30" x2="270" y1="120" y2="120"></line><line x1="90" x2="210" y1="75" y2="75"></line></g></svg><span class="tag" data-i18n="k67">Interiors</span></div>
+<div class="body"><h3 data-i18n="k68">Modern living room interior</h3><div class="meta" data-i18n="k69">Interiors · False ceiling and wardrobe</div></div></article></div>
+<div class="col-md-6 col-lg-4 p-item" data-cat="industrial"><article class="proj">
+<div class="plan"><svg aria-hidden="true" preserveaspectratio="xMidYMid slice" viewbox="0 0 300 150"><g fill="none" stroke="#8fa3b8" stroke-width="1.5"><path d="M20 110 Q150 20 280 110"></path><line x1="20" x2="280" y1="110" y2="110"></line><path d="M85 110 V68 M150 110 V50 M215 110 V68"></path></g></svg><span class="tag" data-i18n="k70">Industrial</span></div>
+<div class="body"><h3 data-i18n="k71">Warehouse with steel roof truss</h3><div class="meta" data-i18n="k72">Industrial · 6,000 sq ft</div></div></article></div>
+</div>
+</div>
 </section>
-
 <section id="process">
-  <div class="container">
-    <div class="row g-5">
-      <div class="col-lg-5">
-        <h2 class="section-title">How I work</h2>
-        <p class="section-sub">Every project follows the same five steps, so you always know what comes next.</p>
-      </div>
-      <div class="col-lg-7">
-        <ol class="steps">
-          <li><h3>Site visit and brief</h3><p>I inspect the plot, soil and surroundings, then note your needs and budget.</p></li>
-          <li><h3>Design and drawings</h3><p>Plans, structural drawings and a BOQ for your review.</p></li>
-          <li><h3>Approvals</h3><p>I prepare and submit the documents for permission.</p></li>
-          <li><h3>Construction supervision</h3><p>Scheduled site visits with a short written report after each one.</p></li>
-          <li><h3>Handover</h3><p>Final inspection, as-built drawings and a list of maintenance tips.</p></li>
-        </ol>
-      </div>
-    </div>
-  </div>
+<div class="container">
+<div class="row g-5">
+<div class="col-lg-5">
+<h2 class="section-title" data-i18n="k73">How we work</h2>
+<p class="section-sub" data-i18n="k74">Every project follows the same five steps, so you always know what comes next.</p>
+</div>
+<div class="col-lg-7">
+<ol class="steps">
+<li><h3 data-i18n="k75">Site visit and brief</h3><p data-i18n="k76">We inspect the plot, soil and surroundings, then note your needs and budget.</p></li>
+<li><h3 data-i18n="k77">Design and drawings</h3><p data-i18n="k78">Plans, structural drawings and a BOQ for your review.</p></li>
+<li><h3 data-i18n="k79">Approvals</h3><p data-i18n="k80">We prepare and submit the documents for permission.</p></li>
+<li><h3 data-i18n="k81">Construction supervision</h3><p data-i18n="k82">Regular site visits to check quality at every stage.</p></li>
+<li><h3 data-i18n="k83">Handover</h3><p data-i18n="k84">Final inspection, as-built drawings and a list of maintenance tips.</p></li>
+</ol>
+</div>
+</div>
+</div>
 </section>
-
-<section id="faq" class="band">
-  <div class="container">
+<section class="band" id="faq">
+<div class="container">
+<div class="row g-5">
+<div class="col-lg-4">
+<h2 class="section-title" data-i18n="k85">Common questions</h2>
+<p class="section-sub" data-i18n="k86">Straight answers before you call.</p>
+</div>
+<div class="col-lg-8">
+<div class="accordion" id="faqList">
+<div class="accordion-item"><h3 class="accordion-header"><button aria-controls="f1" aria-expanded="true" class="accordion-button" data-bs-target="#f1" data-bs-toggle="collapse" data-i18n="k87" type="button">When should I hire a civil engineer for my house?</button></h3>
+<div class="accordion-collapse collapse show" data-bs-parent="#faqList" id="f1"><div class="accordion-body" data-i18n="k88">Before you finalise the plan. Soil, column layout and slab design affect both cost and safety, and they are expensive to change after construction starts.</div></div></div>
+<div class="accordion-item"><h3 class="accordion-header"><button aria-controls="f2" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#f2" data-bs-toggle="collapse" data-i18n="k89" type="button">How often do you visit the site?</button></h3>
+<div class="accordion-collapse collapse" data-bs-parent="#faqList" id="f2"><div class="accordion-body" data-i18n="k90">At every critical stage, such as foundation, reinforcement before concreting, and brickwork. The visit schedule is agreed with you at the start.</div></div></div>
+<div class="accordion-item"><h3 class="accordion-header"><button aria-controls="f3" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#f3" data-bs-toggle="collapse" data-i18n="k91" type="button">Do you work outside Jabalpur?</button></h3>
+<div class="accordion-collapse collapse" data-bs-parent="#faqList" id="f3"><div class="accordion-body" data-i18n="k92">Please call to discuss. Plans and estimates can often be prepared remotely, and site work is decided project by project.</div></div></div>
+<div class="accordion-item"><h3 class="accordion-header"><button aria-controls="f4" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#f4" data-bs-toggle="collapse" data-i18n="k93" type="button">How is the fee decided?</button></h3>
+<div class="accordion-collapse collapse" data-bs-parent="#faqList" id="f4"><div class="accordion-body" data-i18n="k94">It depends on the built-up area and the services you choose. Send the form below or call us, and we will share a quote.</div></div></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="clients">
+<div class="container">
+<h2 class="section-title" data-i18n="k95">What clients say</h2>
+<p class="section-sub mb-4" data-i18n="k96">Sample reviews. Replace them with real feedback.</p>
+<div class="row g-4">
+<div class="col-md-4"><div class="quote"><i class="bi bi-quote"></i><p data-i18n="k97">He caught a reinforcement error before the slab was cast and saved us a lot of money.</p><b data-i18n="k98">Suresh Patel</b><small data-i18n="k99">Home owner</small></div></div>
+<div class="col-md-4"><div class="quote"><i class="bi bi-quote"></i><p data-i18n="k100">The BOQ was clear enough that we could compare three contractors line by line.</p><b data-i18n="k101">Anita Joshi</b><small data-i18n="k102">Shop owner</small></div></div>
+<div class="col-md-4"><div class="quote"><i class="bi bi-quote"></i><p data-i18n="k103">Weekly site reports kept me informed even though I live in another city.</p><b data-i18n="k104">Mohit Rao</b><small data-i18n="k105">Plot owner</small></div></div>
+</div>
+</div>
+</section>
+<section class="band" id="contact">
+<div class="container">
+<div class="row g-5">
+<div class="col-lg-5">
+<h2 class="section-title" data-i18n="k106">Request a quote</h2>
+<p class="section-sub" data-i18n="k107">Tell us about your plot or building and we will get back to you.</p>
+<ul class="list-unstyled mt-4 contact-list">
+<li><i class="bi bi-person-badge-fill"></i><span data-i18n="k108"><strong>Er. Vivek Beohar</strong><br/>B.E. (Civil), MBA, AMIE, Chartered Engineer</span></li>
+<li><i class="bi bi-telephone-fill"></i><span><a href="tel:+919179669671">91796 69671</a></span></li>
+<li><i class="bi bi-envelope-fill"></i><span><a data-i18n="k109" href="mailto:vivek.beohar87@gmail.com">vivek.beohar87@gmail.com</a></span></li>
+<li><i class="bi bi-whatsapp"></i><span><a data-i18n="k110" href="https://wa.me/919179669671" rel="noopener" target="_blank">Chat on WhatsApp</a></span></li>
+<li><i class="bi bi-geo-alt-fill"></i><span><a class="maplink" data-i18n="k111" href="https://www.google.com/maps/search/?api=1&amp;query=Vidit+Fortune+Star+City+Phase+4+Karmeta+Jabalpur" rel="noopener" target="_blank" title="Open in Google Maps">Near Vidit Fortune Star City Phase 4, Karmeta, Jabalpur <i class="bi bi-box-arrow-up-right"></i></a></span></li>
+</ul>
+<div class="map-wrap">
+<iframe allowfullscreen="" height="300" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Vidit+Fortune+Star+City+Phase+4+Karmeta+Jabalpur&amp;output=embed" style="border:0" title="Avishi Associates office location on Google Maps" width="600"></iframe>
+</div>
+<a class="btn btn-line mt-3" data-i18n="k112" href="https://www.google.com/maps/search/?api=1&amp;query=Vidit+Fortune+Star+City+Phase+4+Karmeta+Jabalpur" rel="noopener" target="_blank"><i class="bi bi-sign-turn-right-fill me-2"></i>Get directions</a>
+</div>
+<div class="col-lg-7">
+<form id="quoteForm" novalidate="">
+<div class="row g-3">
+<div class="col-md-6">
+<label class="form-label" data-i18n="k113" for="name">Your name</label>
+<input class="form-control" id="name" required="" type="text"/>
+<div class="invalid-feedback" data-i18n="k114">Enter your name.</div>
+</div>
+<div class="col-md-6">
+<label class="form-label" data-i18n="k115" for="phone">Phone number</label>
+<input class="form-control" id="phone" pattern="[0-9+\s-]{10,15}" required="" type="tel"/>
+<div class="invalid-feedback" data-i18n="k116">Enter a 10-digit phone number.</div>
+</div>
+<div class="col-md-6">
+<label class="form-label" data-i18n="k117" for="email">Email</label>
+<input class="form-control" id="email" required="" type="email"/>
+<div class="invalid-feedback" data-i18n="k118">Enter a valid email address.</div>
+</div>
+<div class="col-md-6">
+<label class="form-label" data-i18n="k119" for="service">Service needed</label>
+<select class="form-select" id="service" required="">
+<option data-i18n="k120" value="">Choose one</option>
+<option data-i18n="k121">Civil plan</option>
+<option data-i18n="k122">Estimate</option>
+<option data-i18n="k123">Construction</option>
+<option data-i18n="k124">Valuation</option>
+<option data-i18n="k125">Interior design</option>
+<option data-i18n="k126">Other building work</option>
+</select>
+<div class="invalid-feedback" data-i18n="k127">Choose a service.</div>
+</div>
+<div class="col-12">
+<label class="form-label" data-i18n="k128" for="msg">Project details</label>
+<textarea class="form-control" id="msg" placeholder="Plot size, location, number of floors, timeline" data-i18n-ph="प्लॉट का साइज़, स्थान, मंज़िलों की संख्या, समय-सीमा" required="" rows="4"></textarea>
+<div class="invalid-feedback" data-i18n="k129">Add a few details about your project.</div>
+</div>
+<div class="col-12">
+<button class="btn btn-rebar" data-i18n="k130" type="submit"><i class="bi bi-whatsapp me-2"></i>Send on WhatsApp</button>
+</div>
+<div class="col-12"><div class="alert alert-success d-none mb-0" id="formOk" role="status"></div></div>
+</div>
+</form>
+</div>
+</div>
+</div>
+</section>
+<div class="cta"><div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
+<h2 class="mb-0 fs-2" data-i18n="k131">Your vision, our expertise.</h2>
+<a class="btn" data-i18n="k132" href="tel:+919179669671"><i class="bi bi-telephone-fill me-2"></i>Call 91796 69671</a>
+</div></div>
+<footer>
+  <div class="container position-relative" style="z-index:2">
     <div class="row g-5">
       <div class="col-lg-4">
-        <h2 class="section-title">Common questions</h2>
-        <p class="section-sub">Straight answers before you call.</p>
+        <div class="f-logo"><span class="tile"><img src="assets/logo-mark.png" alt=""></span><span class="brand-text f-name">Avishi<small>Associates</small></span></div>
+        <p class="f-about" data-i18n="f1">Building dreams with strong foundations. Engineers, architects and builders in Jabalpur.</p>
+        <div class="mb-3"><span class="f-chip" data-i18n="f2">Residential</span><span class="f-chip" data-i18n="f3">Commercial</span><span class="f-chip" data-i18n="f4">Industrial</span><span class="f-chip" data-i18n="f5">Interiors</span></div>
+        <a class="f-cta" href="https://wa.me/919179669671" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i><span data-i18n="f6">Chat on WhatsApp</span></a>
       </div>
-      <div class="col-lg-8">
-        <div class="accordion" id="faqList">
-          <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#f1" aria-expanded="true" aria-controls="f1">When should I hire a civil engineer for my house?</button></h3>
-            <div id="f1" class="accordion-collapse collapse show" data-bs-parent="#faqList"><div class="accordion-body">Before you finalise the plan. Soil, column layout and slab design affect both cost and safety, and they are expensive to change after construction starts.</div></div></div>
-          <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f2" aria-expanded="false" aria-controls="f2">How often do you visit the site?</button></h3>
-            <div id="f2" class="accordion-collapse collapse" data-bs-parent="#faqList"><div class="accordion-body">At every critical stage: foundation, column and slab reinforcement before concreting, and brickwork. You get a short written report after each visit.</div></div></div>
-          <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f3" aria-expanded="false" aria-controls="f3">Do you work outside your city?</button></h3>
-            <div id="f3" class="accordion-collapse collapse" data-bs-parent="#faqList"><div class="accordion-body">Yes, for design and estimation. Supervision outside the city is possible for larger projects, with travel charged separately.</div></div></div>
-          <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f4" aria-expanded="false" aria-controls="f4">How is the fee decided?</button></h3>
-            <div id="f4" class="accordion-collapse collapse" data-bs-parent="#faqList"><div class="accordion-body">It depends on the built-up area and the services you choose. Send the form below and you will get a written quote with no obligation.</div></div></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="clients">
-  <div class="container">
-    <h2 class="section-title">What clients say</h2>
-    <p class="section-sub mb-4">Sample reviews. Replace them with real feedback.</p>
-    <div class="row g-4">
-      <div class="col-md-4"><div class="quote"><i class="bi bi-quote"></i><p>He caught a reinforcement error before the slab was cast and saved us a lot of money.</p><b>Suresh Patel</b><small>Home owner</small></div></div>
-      <div class="col-md-4"><div class="quote"><i class="bi bi-quote"></i><p>The BOQ was clear enough that we could compare three contractors line by line.</p><b>Anita Joshi</b><small>Shop owner</small></div></div>
-      <div class="col-md-4"><div class="quote"><i class="bi bi-quote"></i><p>Weekly site reports kept me informed even though I live in another city.</p><b>Mohit Rao</b><small>Plot owner</small></div></div>
-    </div>
-  </div>
-</section>
-
-<section id="contact" class="band">
-  <div class="container">
-    <div class="row g-5">
-      <div class="col-lg-5">
-        <h2 class="section-title">Request a quote</h2>
-        <p class="section-sub">Tell me about your plot or building. I reply within one working day.</p>
-        <ul class="list-unstyled mt-4">
-          <li class="mb-2"><strong>Phone:</strong> <a href="tel:+910000000000">+91 00000 00000</a></li>
-          <li class="mb-2"><strong>Email:</strong> <a href="mailto:name@example.com">name@example.com</a></li>
-          <li class="mb-2"><strong>Office:</strong> Your address, City, State</li>
-          <li><strong>Hours:</strong> Mon to Sat, 9 am to 6 pm</li>
+      <div class="col-6 col-lg-2"><h4 data-i18n="f19">Quick links</h4><ul class="f-links"><li><a href="#about" data-i18n="f7">About</a></li><li><a href="#services" data-i18n="f8">Services</a></li><li><a href="#projects" data-i18n="f9">Projects</a></li><li><a href="#process" data-i18n="f10">How we work</a></li><li><a href="#faq" data-i18n="f11">FAQ</a></li><li><a href="#contact" data-i18n="f12">Contact</a></li></ul></div>
+      <div class="col-6 col-lg-3"><h4 data-i18n="f20">Our services</h4><ul class="f-links"><li><a href="#services" data-i18n="f13">Civil plan</a></li><li><a href="#services" data-i18n="f14">Estimate</a></li><li><a href="#services" data-i18n="f15">Construction</a></li><li><a href="#services" data-i18n="f16">Valuation</a></li><li><a href="#services" data-i18n="f17">Interior design</a></li><li><a href="#services" data-i18n="f18">All building work</a></li></ul></div>
+      <div class="col-lg-3"><h4 data-i18n="f21">Get in touch</h4>
+        <ul class="f-contact list-unstyled">
+          <li><i class="bi bi-geo-alt-fill"></i><a class="maplink" href="https://www.google.com/maps/search/?api=1&amp;query=Vidit+Fortune+Star+City+Phase+4+Karmeta+Jabalpur" target="_blank" rel="noopener" data-i18n="f22">Near Vidit Fortune Star City Phase 4, Karmeta, Jabalpur <i class="bi bi-box-arrow-up-right"></i></a></li>
+          <li><i class="bi bi-telephone-fill"></i><a href="tel:+919179669671">91796 69671</a></li>
+          <li><i class="bi bi-envelope-fill"></i><a href="mailto:vivek.beohar87@gmail.com">vivek.beohar87@gmail.com</a></li>
+          <li><i class="bi bi-person-badge-fill"></i><span><strong class="text-white">Er. Vivek Beohar</strong><br><span data-i18n="f23">B.E. (Civil), MBA, AMIE, Chartered Engineer</span></span></li>
         </ul>
       </div>
-      <div class="col-lg-7">
-        <form id="quoteForm" novalidate>
-          <div class="row g-3">
-            <div class="col-md-6">
-              <label for="name" class="form-label">Your name</label>
-              <input type="text" class="form-control" id="name" required>
-              <div class="invalid-feedback">Enter your name.</div>
-            </div>
-            <div class="col-md-6">
-              <label for="phone" class="form-label">Phone number</label>
-              <input type="tel" class="form-control" id="phone" pattern="[0-9+\s-]{10,15}" required>
-              <div class="invalid-feedback">Enter a 10-digit phone number.</div>
-            </div>
-            <div class="col-md-6">
-              <label for="email" class="form-label">Email</label>
-              <input type="email" class="form-control" id="email" required>
-              <div class="invalid-feedback">Enter a valid email address.</div>
-            </div>
-            <div class="col-md-6">
-              <label for="service" class="form-label">Service needed</label>
-              <select class="form-select" id="service" required>
-                <option value="">Choose one</option>
-                <option>Structural design</option>
-                <option>Site supervision</option>
-                <option>Estimation and BOQ</option>
-                <option>Planning and approvals</option>
-                <option>Land survey and layout</option>
-                <option>Structural audit</option>
-              </select>
-              <div class="invalid-feedback">Choose a service.</div>
-            </div>
-            <div class="col-12">
-              <label for="msg" class="form-label">Project details</label>
-              <textarea class="form-control" id="msg" rows="4" placeholder="Plot size, location, number of floors, timeline" required></textarea>
-              <div class="invalid-feedback">Add a few details about your project.</div>
-            </div>
-            <div class="col-12">
-              <button type="submit" class="btn btn-rebar">Send request</button>
-            </div>
-            <div class="col-12"><div id="formOk" class="alert alert-success d-none mb-0" role="status"></div></div>
-          </div>
-        </form>
-      </div>
     </div>
+    <div class="f-bottom"><span data-i18n="f24">&copy; <span id="yr"></span> Designed & Developed by Rohit Sahu | All Rights Reserved
+.</span><span class="f-motto" data-i18n="f25">Strong structures last forever.</span><a class="f-top" href="#top" data-i18n="f26"><i class="bi bi-arrow-up"></i> Back to top</a></div>
   </div>
-</section>
-
-<div class="cta"><div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
-  <h2 class="mb-0 fs-2">Planning to build? Get the structure right first.</h2>
-  <a class="btn" href="#contact">Request a quote</a>
-</div></div>
-
-<footer>
-  <div class="container d-flex flex-wrap justify-content-between gap-2">
-    <span>&copy; <span id="yr"></span> Er. Rakesh Verma. All rights reserved.</span>
-    <a href="#top">Back to top</a>
-  </div>
+  <div class="ghost" aria-hidden="true">AVISHI</div>
 </footer>
-
-<a class="fab fab-wa" href="https://wa.me/910000000000" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="bi bi-whatsapp"></i></a>
-<button class="fab fab-top" id="toTop" type="button" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
-
+<a aria-label="Chat on WhatsApp" class="fab fab-wa" href="https://wa.me/919179669671" rel="noopener" target="_blank"><i class="bi bi-whatsapp"></i></a>
+<button aria-label="Back to top" class="fab fab-top" id="toTop" type="button"><i class="bi bi-arrow-up"></i></button>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script>
 document.getElementById('yr').textContent = new Date().getFullYear();
@@ -413,7 +512,7 @@ filterBtns.forEach(btn => btn.addEventListener('click', () => {
   items.forEach(i => i.classList.toggle('d-none', f !== 'all' && i.dataset.cat !== f));
 }));
 
-// Quote form: validate, then open the user's email app with the details filled in
+// Quote form: validate, then open WhatsApp with the details filled in
 const form = document.getElementById('quoteForm');
 form.addEventListener('submit', e => {
   e.preventDefault();
@@ -421,12 +520,35 @@ form.addEventListener('submit', e => {
   if (!form.checkValidity()) return;
   const v = id => document.getElementById(id).value.trim();
   const body = `Name: ${v('name')}\nPhone: ${v('phone')}\nEmail: ${v('email')}\nService: ${v('service')}\n\n${v('msg')}`;
-  const subject = `Quote request: ${v('service')}`;
+  const hiL = document.documentElement.lang === 'hi';
+  const text = (hiL ? 'कोटेशन अनुरोध: ' : 'Quote request: ') + v('service') + '\n\n' + body;
   const ok = document.getElementById('formOk');
-  ok.textContent = 'Thanks, ' + v('name') + '. Your email app will open with the request ready to send.';
+  ok.textContent = hiL ? 'धन्यवाद, ' + v('name') + '। आपके अनुरोध के साथ WhatsApp खुलेगा।' : 'Thanks, ' + v('name') + '. WhatsApp will open with your request ready to send.';
   ok.classList.remove('d-none');
-  window.location.href = `mailto:name@example.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  window.open('https://wa.me/919179669671?text=' + encodeURIComponent(text), '_blank');
 });
+
+// Language switch (English / Hindi)
+const I18N = {"k2": "परिचय", "k3": "सेवाएँ", "k4": "प्रोजेक्ट", "k5": "कार्य प्रक्रिया", "k6": "संपर्क", "k7": "कोटेशन माँगें", "k11": "कोटेशन माँगें", "k8": "<i class=\"bi bi-patch-check-fill\"></i> चार्टर्ड इंजीनियर · AMIE", "k9": "मज़बूत नींव पर <em>सपनों का निर्माण</em>।", "k10": "घर, दुकान, फैक्ट्री और हर तरह के भवन के लिए सिविल प्लान, एस्टीमेट, निर्माण, वैल्यूएशन और इंटीरियर डिज़ाइन, जबलपुर में।", "k12": "इंजीनियर विवरण", "k13": "नाम", "k15": "योग्यता", "k17": "ईमेल", "k19": "मोबाइल", "k20": "कार्यालय", "k21": "कर्मेटा, जबलपुर <i class=\"bi bi-box-arrow-up-right\"></i>", "k22": "मुख्य सेवाएँ", "k23": "क्षेत्रों में सेवा", "k25": "चार्टर्ड इंजीनियर", "k27": "प्रबंधन योग्यता", "k28": "इंजीनियर, आर्किटेक्ट और बिल्डर", "k29": "अविशी एसोसिएट्स का नेतृत्व <strong>Er. Vivek Beohar</strong> करते हैं: B.E. (Civil), MBA, AMIE और चार्टर्ड इंजीनियर, इंस्टीट्यूट ऑफ़ इंजीनियर्स, जबलपुर डिवीज़न के सदस्य। पहले प्लान से लेकर अंतिम हैंडओवर तक, आप एक ही टीम के साथ काम करते हैं।", "k30": "<i class=\"bi bi-check-circle-fill\"></i> प्लान, एस्टीमेट और निर्माण, सब एक ही छत के नीचे", "k31": "<i class=\"bi bi-check-circle-fill\"></i> आवासीय, व्यावसायिक, औद्योगिक और इंटीरियर", "k32": "<i class=\"bi bi-check-circle-fill\"></i> सुरक्षा से बेहतर कल का निर्माण, हर साइट पर", "k33": "“मज़बूत संरचनाएँ सदा टिकती हैं।”", "k34": "सेवाएँ", "k35": "आपके भवन की हर ज़रूरत, एक ही जगह।", "k36": "सिविल प्लान<small class=\"hi d-block\">Civil plan</small>", "k37": "फ्लोर प्लान, एलिवेशन और स्ट्रक्चरल ड्रॉइंग, अप्रूवल और आपके ठेकेदार के लिए तैयार।", "k38": "एस्टीमेट<small class=\"hi d-block\">Estimate</small>", "k39": "विस्तृत मात्रा और लागत, ताकि आप भरोसे से बजट बना सकें और कोटेशन की तुलना कर सकें।", "k40": "कंस्ट्रक्शन<small class=\"hi d-block\">Construction</small>", "k41": "नींव से फिनिशिंग तक, हर चरण पर नियमित निगरानी के साथ गुणवत्तापूर्ण निर्माण।", "k42": "वेल्यूएशन<small class=\"hi d-block\">Valuation</small>", "k43": "लोन, खरीद, बिक्री और रिकॉर्ड के लिए संपत्ति और भवन की वैल्यूएशन रिपोर्ट।", "k44": "इंटीरियर डिज़ाइन<small class=\"hi d-block\">Interior design</small>", "k45": "लेआउट, फॉल्स सीलिंग, फर्नीचर और फिनिश, जो आपकी जगह को उपयोगी और सुंदर बनाएँ।", "k46": "समस्त प्रकार के भवन निर्माण कार्य<small class=\"hi d-block\">All building work</small>", "k47": "घर, दुकान, फैक्ट्री और बहुत कुछ, शुरू से अंत तक।", "k48": "पूर्ण किए गए प्रोजेक्ट", "k49": "नमूना प्रविष्टियाँ। इन्हें असली प्रोजेक्ट और फ़ोटो से बदलें।", "k50": "सभी", "k51": "आवासीय", "k52": "व्यावसायिक", "k53": "औद्योगिक", "k54": "इंटीरियर", "k55": "आवासीय", "k56": "दो मंज़िला पारिवारिक मकान", "k57": "आवासीय · 2,400 वर्ग फुट · RCC फ्रेम", "k58": "व्यावसायिक", "k59": "शॉपिंग कॉम्प्लेक्स, G+3", "k60": "व्यावसायिक · 12 दुकानें · बेसमेंट पार्किंग", "k61": "औद्योगिक", "k62": "फैक्ट्री शेड, PEB स्ट्रक्चर", "k63": "औद्योगिक · स्टील स्ट्रक्चर", "k64": "आवासीय", "k65": "अपार्टमेंट ब्लॉक, 8 फ्लैट", "k66": "आवासीय · स्टिल्ट + 4 मंज़िल", "k67": "इंटीरियर", "k68": "आधुनिक लिविंग रूम इंटीरियर", "k69": "इंटीरियर · फॉल्स सीलिंग और अलमारी", "k70": "औद्योगिक", "k71": "स्टील रूफ ट्रस वाला वेयरहाउस", "k72": "औद्योगिक · 6,000 वर्ग फुट", "k73": "हम कैसे काम करते हैं", "k74": "हर प्रोजेक्ट इन्हीं पाँच चरणों में चलता है, ताकि आपको हमेशा पता रहे कि आगे क्या होगा।", "k75": "साइट विज़िट और ब्रीफ़", "k76": "हम प्लॉट, मिट्टी और आसपास का निरीक्षण करते हैं, फिर आपकी ज़रूरत और बजट नोट करते हैं।", "k77": "डिज़ाइन और ड्रॉइंग", "k78": "आपकी समीक्षा के लिए प्लान, स्ट्रक्चरल ड्रॉइंग और BOQ।", "k79": "अनुमतियाँ", "k80": "हम अनुमति के लिए दस्तावेज़ तैयार करके जमा करते हैं।", "k81": "निर्माण की निगरानी", "k82": "हर चरण पर गुणवत्ता जाँचने के लिए नियमित साइट विज़िट।", "k83": "हैंडओवर", "k84": "अंतिम निरीक्षण, एज़-बिल्ट ड्रॉइंग और रखरखाव के सुझावों की सूची।", "k85": "आम सवाल", "k86": "कॉल करने से पहले सीधे जवाब।", "k87": "अपने मकान के लिए सिविल इंजीनियर कब रखना चाहिए?", "k88": "प्लान फ़ाइनल करने से पहले। मिट्टी, कॉलम लेआउट और स्लैब डिज़ाइन लागत और सुरक्षा दोनों पर असर डालते हैं, और निर्माण शुरू होने के बाद इन्हें बदलना महँगा पड़ता है।", "k89": "आप साइट पर कितनी बार आते हैं?", "k90": "हर अहम चरण पर, जैसे नींव, कंक्रीट डालने से पहले सरिया (रीइन्फोर्समेंट) और ईंट की चिनाई। विज़िट का शेड्यूल शुरू में ही आपके साथ तय होता है।", "k91": "क्या आप जबलपुर के बाहर भी काम करते हैं?", "k92": "कृपया कॉल करके बात करें। प्लान और एस्टीमेट अक्सर दूर से भी तैयार हो सकते हैं, और साइट का काम प्रोजेक्ट के हिसाब से तय होता है।", "k93": "फ़ीस कैसे तय होती है?", "k94": "यह निर्मित क्षेत्र और आपकी चुनी हुई सेवाओं पर निर्भर करती है। नीचे का फ़ॉर्म भरें या हमें कॉल करें, हम कोटेशन भेज देंगे।", "k95": "ग्राहक क्या कहते हैं", "k96": "नमूना समीक्षाएँ। इन्हें असली फ़ीडबैक से बदलें।", "k97": "उन्होंने स्लैब डालने से पहले सरिया की एक गलती पकड़ ली और हमारे काफ़ी पैसे बचा दिए।", "k99": "मकान मालिक", "k100": "BOQ इतना साफ़ था कि हम तीन ठेकेदारों के रेट लाइन-बाय-लाइन मिला सके।", "k102": "दुकान मालिक", "k103": "मैं दूसरे शहर में रहता हूँ, फिर भी साप्ताहिक साइट रिपोर्ट से मुझे पूरी जानकारी मिलती रही।", "k105": "प्लॉट मालिक", "k106": "कोटेशन माँगें", "k107": "अपने प्लॉट या भवन के बारे में बताएँ, हम आपसे संपर्क करेंगे।", "k108": "<strong>Er. Vivek Beohar</strong><br/>B.E. (Civil), MBA, AMIE, चार्टर्ड इंजीनियर", "k110": "WhatsApp पर चैट करें", "k111": "विदित फॉर्च्यून स्टार सिटी फेज 4 के पास, कर्मेटा, जबलपुर <i class=\"bi bi-box-arrow-up-right\"></i>", "k112": "<i class=\"bi bi-sign-turn-right-fill me-2\"></i>रास्ता देखें", "k113": "आपका नाम", "k114": "अपना नाम लिखें।", "k115": "फ़ोन नंबर", "k116": "10 अंकों का फ़ोन नंबर लिखें।", "k117": "ईमेल", "k118": "सही ईमेल पता लिखें।", "k119": "आवश्यक सेवा", "k120": "चुनें", "k121": "सिविल प्लान", "k122": "एस्टीमेट", "k123": "कंस्ट्रक्शन", "k124": "वेल्यूएशन", "k125": "इंटीरियर डिज़ाइन", "k126": "अन्य भवन निर्माण कार्य", "k127": "कोई सेवा चुनें।", "k128": "प्रोजेक्ट का विवरण", "k129": "अपने प्रोजेक्ट के बारे में थोड़ा लिखें।", "k130": "<i class=\"bi bi-whatsapp me-2\"></i>WhatsApp पर भेजें", "k131": "आपका विज़न, हमारी विशेषज्ञता।", "k132": "<i class=\"bi bi-telephone-fill me-2\"></i>कॉल करें 91796 69671", "k134": "ऊपर जाएँ", "k133": "© <span id=\"yr\"></span> अविशी एसोसिएट्स। साथ मिलकर बनाएँ आने वाला कल।<br/><a class=\"maplink\" href=\"https://www.google.com/maps/search/?api=1&amp;query=Vidit+Fortune+Star+City+Phase+4+Karmeta+Jabalpur\" rel=\"noopener\" target=\"_blank\"><i class=\"bi bi-geo-alt-fill\"></i> विदित फॉर्च्यून स्टार सिटी फेज 4 के पास, कर्मेटा, जबलपुर</a>"};
+Object.assign(I18N, {"f1": "मज़बूत नींव पर सपनों का निर्माण। जबलपुर में इंजीनियर, आर्किटेक्ट और बिल्डर।", "f2": "आवासीय", "f3": "व्यावसायिक", "f4": "औद्योगिक", "f5": "इंटीरियर", "f6": "WhatsApp पर चैट करें", "f7": "परिचय", "f8": "सेवाएँ", "f9": "प्रोजेक्ट", "f10": "कार्य प्रक्रिया", "f11": "आम सवाल", "f12": "संपर्क", "f13": "सिविल प्लान", "f14": "एस्टीमेट", "f15": "कंस्ट्रक्शन", "f16": "वेल्यूएशन", "f17": "इंटीरियर डिज़ाइन", "f18": "समस्त भवन निर्माण कार्य", "f19": "त्वरित लिंक", "f20": "हमारी सेवाएँ", "f21": "संपर्क करें", "f22": "विदित फॉर्च्यून स्टार सिटी फेज 4 के पास, कर्मेटा, जबलपुर <i class=\"bi bi-box-arrow-up-right\"></i>", "f23": "B.E. (Civil), MBA, AMIE, चार्टर्ड इंजीनियर", "f24": "© <span id=\"yr\"></span> रोहित साहू द्वारा डिज़ाइन और विकसित | सर्वाधिकार सुरक्षित।", "f25": "मज़बूत संरचनाएँ सदा टिकती हैं।", "f26": "<i class=\"bi bi-arrow-up\"></i> ऊपर जाएँ"});
+const i18nEls = [...document.querySelectorAll('[data-i18n]')];
+i18nEls.forEach(e => { e.dataset.en = e.innerHTML; });
+const phEls = [...document.querySelectorAll('[data-i18n-ph]')];
+phEls.forEach(e => { e.dataset.enPh = e.getAttribute('placeholder'); });
+const enTitle = document.title, hiTitle = 'अविशी एसोसिएट्स | सिविल इंजीनियर, आर्किटेक्ट और बिल्डर, जबलपुर';
+function setLang(l) {
+  i18nEls.forEach(e => { const t = I18N[e.dataset.i18n]; e.innerHTML = (l === 'hi' && t) ? t : e.dataset.en; });
+  phEls.forEach(e => e.setAttribute('placeholder', l === 'hi' ? e.dataset.i18nPh : e.dataset.enPh));
+  document.documentElement.lang = l;
+  document.title = l === 'hi' ? hiTitle : enTitle;
+  document.querySelectorAll('.lang-toggle button').forEach(b => { const on = b.dataset.lang === l; b.classList.toggle('active', on); b.setAttribute('aria-pressed', on); });
+  const y = document.getElementById('yr'); if (y) y.textContent = new Date().getFullYear();
+  try { localStorage.setItem('avishi-lang', l); } catch (e) {}
+}
+document.querySelectorAll('.lang-toggle button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+let savedLang = 'en';
+try { savedLang = localStorage.getItem('avishi-lang') || 'en'; } catch (e) {}
+if (savedLang === 'hi') setLang('hi');
 </script>
 </body>
 </html>
